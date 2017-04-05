@@ -12,8 +12,8 @@ math problems on a pc, with calculators disabled.
   version with access to examples ( open/save/ save as)
 ## Translation
 ### Finnish/Swedish
-- Tarkistus -> Kontroll (/sv/bedomning)
-- Säästä merkinnät -> Spara Anteckningar 
+- Tarkistus -> Kontroll (/sv/bedomning ??) // ei sama kuin arvionti-pisteytys. 
+- Säästä merkinnät -> Spara Anteckningar // ei sama kuin arviointi-pisteytys
 
 
 ## Usage issues
