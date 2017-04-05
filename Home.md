@@ -11,9 +11,9 @@ math problems on a pc, with calculators disabled.
   learning version ( with lots of prewritten formulas and texts )
   version with access to examples ( open/save/ save as)
 ## Translation
-- Finnish/Swedish
-Tarkistus -> Kontroll
-Säästä merkinnät -> Spara Anteckningar
+### Finnish/Swedish
+- Tarkistus -> Kontroll
+- Säästä merkinnät -> Spara Anteckningar
 
 
 ## Usage issues
