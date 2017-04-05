@@ -6,12 +6,21 @@ math problems on a pc, with calculators disabled.
 ## Usability issues
 - alt text when hovering symbols ?
 
+- Can we have various versions.
+  simple version
+  learning version ( with lots of prewritten formulas and texts )
+  version with access to examples ( open/save/ save as)
 
 ## Usage issues
 - Problems, examples
 
+Maybe we need a
+LATEX FORMULA button
+
 ## Functionality
-- multiplication, division
+- multiplication, division in simple input ( and LATEX)
+- others in LATEX INPUT BOX
+- Text formatting ..
 
 ## WIKI CONTRIBUTORS
 
