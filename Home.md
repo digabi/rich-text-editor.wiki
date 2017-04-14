@@ -31,92 +31,24 @@ Maybe we need a
 | 1.06   | \lim_{X}  | gränsvärde  |   |
 | 1.07   | \overrightarrow{X}  | vektorpil  |   |
 |1.08 | X_X | index |
-|1.09 | \sqrt[X]{X} | index |
-
-rötter
-1.09
-
-\sum_{X}^{X}
-summor
-1.10
-
-\binom{X}{X}
-binom, vektor
-matris
-1.11
-
-\sin
-sin
-1.12
-
-\cos
-
-
-1.13
-
-\tan
-
-
-1.14
-
-\arcsin
-
-
-1.16
-
-\arccos
-
-
-1.17
-
-\arctan
-
-
-1.18
-
-\vec{X}
-vektor
-1.19
-
-\bar{X}
-vektor
-1.20
-
-\underline{X}
-understäckat
-1.21
-
- \overleftarrow{X}
-pil till vänster
-1.22
-
-|X|
-absolutbelopp
-1.23
-
-(X)
-matris
-1.24
-
-_{A}^{Z}X
-grund-
-ämnen
-
-
-Saknas
-
-
-Latex-
-kommandon
-Bild
-LaTeX
-Text
-11.01
-
-[X]_{X}^{X}
-integral-
-insättning
-
+|1.09 | \sqrt[X]{X} | rötter |
+| 1.10 | \sum_{X}^{X} | summor |
+| 1.11 | \binom{X}{X} | binom, vektor, matris |
+| 1.12| \sin | sin |
+| 1.13| \cos |
+| 1.14 | \tan |
+| 1.15 | \tan |
+| 1.16| \arcsin |
+| 1.17| \arccos |
+| 1.18| \arctan |
+| 1.19 | \vec{X} | vektor |
+| 1.20 | \bar{X}| vektor |
+| 1.21 | \underline{X} | understräckat |
+| 1.22|  \overleftarrow{X} | pil till vänster |
+| 1.23| |X|| absolutbelopp |
+| 1.24 | (X)| matris |
+| 1.25| _{A}^{Z}X| grundämnesisotop |
+|1.26 | [X]_{X}^{X} | integralinsättning |
 
 ## Functionality
 - multiplication, division in simple input ( and LATEX)
