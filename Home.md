@@ -20,41 +20,19 @@ math problems on a pc, with calculators disabled.
 - Problems, examples
 
 Maybe we need a
-LATEX FORMULA button
+"LATEX KAAVA" LATEX FORMULA button
 
-|Latex-   |   |   |   |   |
-|kommandon   | Bild   |   Text|   |   |
+| LaTeX   | Bild   | Text|   |   |
 |---|---|---|---|---|
-|1.01   |\sqrt{ }   |kvadratroten   |   |   |
-|1.02   |^{ }   |upphöjt i    |   |   |
-|   |   |   |   |   |
+| 1.01   | \sqrt{ }   | kvadratroten   |   |   |
+| 1.02   | ^{ }   | upphöjt i    |   |   |
+| 1.04   | \frac{X}{X}  | bråk  |   |   |
+| 1.05   | \int_{X}^{X}   | integral  |   |   |
+| 1.06   | \lim_{X}  | gränsvärde  |   |   |
+| 1.07   | \overrightarrow{X}  | vektorpil  |   |   |
+|1.08 | X_X | index
+|1.09 | \sqrt[X]{X} | index 
 
-
-1.02.
-
-1.03
-
-\frac{X}{X}
-bråk
-1.04
-
-\int_{X}^{X}
-integral
-1.05
-
-\lim_{X}
-gränsvärde
-1.06
-
-$ \overrightarrow{X} $
-pil
-1.07
-
-X_X
-index
-1.08
-
-\sqrt[X]{X}
 rötter
 1.09
 
