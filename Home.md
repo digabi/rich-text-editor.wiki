@@ -22,16 +22,16 @@ math problems on a pc, with calculators disabled.
 Maybe we need a
 "LATEX KAAVA" LATEX FORMULA button
 
-| LaTeX   | Bild   | Text|   |   |
-|---|---|---|---|---|
-| 1.01   | \sqrt{ }   | kvadratroten   |   |   |
-| 1.02   | ^{ }   | upphöjt i    |   |   |
-| 1.04   | \frac{X}{X}  | bråk  |   |   |
-| 1.05   | \int_{X}^{X}   | integral  |   |   |
-| 1.06   | \lim_{X}  | gränsvärde  |   |   |
-| 1.07   | \overrightarrow{X}  | vektorpil  |   |   |
-|1.08 | X_X | index
-|1.09 | \sqrt[X]{X} | index 
+| LaTeX   | Bild   | Text(sv) | Kuvaus(fi)   |
+|---|---|---|---|
+| 1.01   | \sqrt{ }   | kvadratroten   |   |
+| 1.02   | ^{ }   | upphöjt i    |   |
+| 1.04   | \frac{X}{X}  | bråk  |   |
+| 1.05   | \int_{X}^{X}   | integral  |   |
+| 1.06   | \lim_{X}  | gränsvärde  |   |
+| 1.07   | \overrightarrow{X}  | vektorpil  |   |
+|1.08 | X_X | index |
+|1.09 | \sqrt[X]{X} | index |
 
 rötter
 1.09
