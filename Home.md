@@ -22,6 +22,129 @@ math problems on a pc, with calculators disabled.
 Maybe we need a
 LATEX FORMULA button
 
+
+
+Latex-
+kommandon
+Bild
+LaTeX
+Text
+1.01.
+
+\sqrt{ }
+kvadratroten
+1.02.
+
+^{ }
+upphöjt i 
+1.03
+
+\frac{X}{X}
+bråk
+1.04
+
+\int_{X}^{X}
+integral
+1.05
+
+\lim_{X}
+gränsvärde
+1.06
+
+$ \overrightarrow{X} $
+pil
+1.07
+
+X_X
+index
+1.08
+
+\sqrt[X]{X}
+rötter
+1.09
+
+\sum_{X}^{X}
+summor
+1.10
+
+\binom{X}{X}
+binom, vektor
+matris
+1.11
+
+\sin
+sin
+1.12
+
+\cos
+
+
+1.13
+
+\tan
+
+
+1.14
+
+\arcsin
+
+
+1.16
+
+\arccos
+
+
+1.17
+
+\arctan
+
+
+1.18
+
+\vec{X}
+vektor
+1.19
+
+\bar{X}
+vektor
+1.20
+
+\underline{X}
+understäckat
+1.21
+
+ \overleftarrow{X}
+pil till vänster
+1.22
+
+|X|
+absolutbelopp
+1.23
+
+(X)
+matris
+1.24
+
+_{A}^{Z}X
+grund-
+ämnen
+
+
+Saknas
+
+
+Latex-
+kommandon
+Bild
+LaTeX
+Text
+11.01
+
+[X]_{X}^{X}
+integral-
+insättning
+
+
 ## Functionality
 - multiplication, division in simple input ( and LATEX)
 - others in LATEX INPUT BOX
