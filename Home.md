@@ -45,7 +45,7 @@ Maybe we need a
 | 1.20 | \bar{X}| vektor |
 | 1.21 | \underline{X} | understräckat |
 | 1.22|  \overleftarrow{X} | pil till vänster |
-| 1.23| \|X\| absolutbelopp |
+| 1.23| \|X\| | absolutbelopp |
 | 1.24 | (X)| matris |
 | 1.25| _{A}^{Z}X| grundämnesisotop |
 |1.26 | [X]_{X}^{X} | integralinsättning |
