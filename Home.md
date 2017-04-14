@@ -22,7 +22,11 @@ math problems on a pc, with calculators disabled.
 Maybe we need a
 LATEX FORMULA button
 
-
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 Latex-
 kommandon
