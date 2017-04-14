@@ -22,25 +22,16 @@ math problems on a pc, with calculators disabled.
 Maybe we need a
 LATEX FORMULA button
 
-|   |   |   |   |   |
+|Latex-   |   |   |   |   |
+|kommandon   | Bild   |   Text|   |   |
 |---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
+|1.01   |\sqrt{ }   |kvadratroten   |   |   |
+|1.02   |^{ }   |upphöjt i    |   |   |
 |   |   |   |   |   |
 
-Latex-
-kommandon
-Bild
-LaTeX
-Text
-1.01.
 
-\sqrt{ }
-kvadratroten
 1.02.
 
-^{ }
-upphöjt i 
 1.03
 
 \frac{X}{X}
