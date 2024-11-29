@@ -5,10 +5,10 @@ This documentation was last updated for rich-text-editor@8.1.9. This document is
 ## Components
 
 ### The Context
-RTE uses a React Context to hold some shared functions and parts of the state, and to handle communication across the components. Most significantly, it manages the hydration, creation and removal of equation editors.
+RTE uses a React Context to hold some shared functions and parts of the state, and to handle communication across the components. Most significantly, it manages the hydration, creation and removal of equation editors. The boundary of what lives in the context and what is in the components is not very well defined, but generally things that need to be called across components are in the context.
 
 ### Main text area
-This is the core of the editor, where the user fills in their answer. Under the hood, it is a `<div>` with the attribute `contenteditable`. This already makes it into a (pretty bad) rich text editor that is capable of rendering and editing arbitrary HTML content. The user cannot just write HTML into it and expect it to be hydrated into proper DOM elements though - elements need to be added either programmatically or via pasting it as HTML from another source. We sanitize any pasted content, more on that later. Technically, this component also controls the rendering of the other components: The toolbar, the help dialog and opened equation editors.
+This is the core of the editor, where the user fills in their answer. Under the hood, it is a `<div>` with the attribute `contenteditable`. This already natively makes it into a (pretty bad) rich text editor that is capable of rendering and editing arbitrary HTML content. The user cannot just write HTML into it and expect it to be hydrated into proper DOM elements though - elements need to be added either programmatically or via pasting it as HTML from another source. We sanitize any pasted content, more on that later. Technically, this component also controls the rendering of the other components: The toolbar, the help dialog and opened equation editors.
 
 Since the content is plain HTML, we need to do some special tricks to make everything work cleanly with React. Most significantly, equations (images with a source that contains `/math.svg`) need to have click handlers that create an equation editor component. To make this magic work, you'll see snippets like this in different parts of the codebase:
 ```typescript
