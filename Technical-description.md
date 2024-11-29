@@ -19,7 +19,7 @@ setTimeout(() => {
   }, 0)
 }, 0)
 ```
-Performing and action after a timeout of 0 milliseconds delays the action until the next event loop. This means that possible straight up DOM manipulations are done, and we're able to do our handling based on them (i.e. make pasted equation images in the DOM clickable, and then take the editor's `innerHTML` and pass it to the provided answer saving function). 
+Performing an action after a timeout of 0 milliseconds delays the action until the next event loop. This means that possible straight up DOM manipulations are done, and we're able to do our handling based on them (i.e. make pasted equation images in the DOM clickable, and _then_ take the editor's `innerHTML` and pass it to the provided answer saving function). 
 
 #### Keyboard Shortcuts
 There are three shortcuts that the text area listens for:
